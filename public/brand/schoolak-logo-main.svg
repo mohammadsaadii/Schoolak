@@ -1,0 +1,25 @@
+<svg width="332" height="92" viewBox="0 0 332 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g filter="url(#shadow)">
+    <rect x="4" y="12" width="64" height="64" rx="22" fill="#ffffff" fill-opacity="0.96"/>
+    <rect x="4.75" y="12.75" width="62.5" height="62.5" rx="21.25" stroke="#0C4A8A" stroke-opacity="0.08" stroke-width="1.5"/>
+  </g>
+  <path d="M15 45c7-6 13-8 21-8v20c-8 0-14 3-21 8z" fill="#ffffff" stroke="#DBE7F6" stroke-width="1.5"/>
+  <path d="M57 45c-7-6-13-8-21-8v20c8 0 14 3 21 8z" fill="#F7FBFF" stroke="#DBE7F6" stroke-width="1.5"/>
+  <path d="M36 37v22" stroke="#0C4A8A" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M21 47h9M21 52h9M42 47h9M42 52h9" stroke="#B7D7F2" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M21 31c5-9 23-9 30 0" stroke="#4CB8F5" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M18 27c7-11 28-11 36 0" stroke="#7BC96F" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M15 23c9-13 34-13 42 0" stroke="#F4A340" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M12 19c11-15 40-15 48 0" stroke="#F7C548" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M20 31l16-8 16 8-16 8z" fill="#0C4A8A"/>
+  <path d="M28 34h16v4.5H28z" fill="#4CB8F5"/>
+  <path d="M51 31v11c0 1.6-.9 3-2.3 3.8l-2.1 1V32.2z" fill="#F7C548"/>
+  <circle cx="48.6" cy="47.1" r="2.3" fill="#F7C548"/>
+  <text x="82" y="42" fill="#1D3557" font-family="Outfit, Plus Jakarta Sans, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.7">SCHOOLAK</text>
+  <text x="84" y="63" fill="#667085" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.1">INCLUSIVE LEARNING PLATFORM</text>
+  <defs>
+    <filter id="shadow" x="0" y="8" width="72" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="9" flood-color="#0C4A8A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,57 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  line-height: 0;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 24px rgba(12, 74, 138, 0.14));
+}
+
+.main {
+  width: min(220px, 100%);
+}
+
+.navbar {
+  width: clamp(150px, 12vw, 170px);
+}
+
+.footer {
+  width: min(188px, 100%);
+}
+
+.mobile {
+  width: 150px;
+}
+
+.icon {
+  width: 52px;
+}
+
+.white .image {
+  filter: brightness(1.04) contrast(1.02) drop-shadow(0 12px 28px rgba(8, 21, 33, 0.26));
+}
+
+:global([data-theme="dark"]) .image {
+  filter: brightness(1.03) contrast(1.02) drop-shadow(0 12px 28px rgba(7, 21, 33, 0.34));
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    width: 145px;
+  }
+
+  .footer {
+    width: 170px;
+  }
+
+  .mobile {
+    width: 138px;
+  }
+}

@@ -1,0 +1,25 @@
+<svg width="286" height="86" viewBox="0 0 286 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g filter="url(#shadow)">
+    <rect x="3" y="12" width="60" height="60" rx="20" fill="#ffffff" fill-opacity="0.96"/>
+    <rect x="3.75" y="12.75" width="58.5" height="58.5" rx="19.25" stroke="#0C4A8A" stroke-opacity="0.08" stroke-width="1.5"/>
+  </g>
+  <path d="M14 43c6-5 12-8 19-8v19c-7 0-13 3-19 7z" fill="#ffffff" stroke="#DBE7F6" stroke-width="1.5"/>
+  <path d="M52 43c-6-5-12-8-19-8v19c7 0 13 3 19 7z" fill="#F7FBFF" stroke="#DBE7F6" stroke-width="1.5"/>
+  <path d="M33 35v21" stroke="#0C4A8A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M19 44h8M19 48.8h8M39 44h8M39 48.8h8" stroke="#B7D7F2" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M18 29c5-8 21-8 27 0" stroke="#4CB8F5" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M15 25c7-10 26-10 33 0" stroke="#7BC96F" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M12 21c9-12 31-12 39 0" stroke="#F4A340" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M9 17c10-14 37-14 45 0" stroke="#F7C548" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M18 29l15-7 15 7-15 7z" fill="#0C4A8A"/>
+  <path d="M26 32h14v4.2H26z" fill="#4CB8F5"/>
+  <path d="M47 29v10.5c0 1.5-.8 2.8-2.2 3.5l-1.9.9V30.2z" fill="#F7C548"/>
+  <circle cx="44.8" cy="44.6" r="2.2" fill="#F7C548"/>
+  <text x="74" y="39" fill="#1D3557" font-family="Outfit, Plus Jakarta Sans, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-1.4">SCHOOLAK</text>
+  <text x="75" y="58" fill="#667085" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.6">MODERN SCHOOL INTELLIGENCE</text>
+  <defs>
+    <filter id="shadow" x="0" y="8" width="66" height="66" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0C4A8A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+</svg>

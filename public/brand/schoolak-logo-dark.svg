@@ -1,0 +1,17 @@
+<svg width="252" height="72" viewBox="0 0 252 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="8" width="56" height="56" rx="18" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M11 39c6-5 11-7 18-7v18c-7 0-12 2-18 7z" fill="#ffffff" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M49 39c-6-5-11-7-18-7v18c7 0 12 2 18 7z" fill="#F7FBFF" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M30 32v19" stroke="#4CB8F5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M16 41h8M16 45.5h8M36 41h8M36 45.5h8" stroke="#B7D7F2" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M16 27c5-8 20-8 26 0" stroke="#4CB8F5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M13.5 23.5c6-10 25-10 31 0" stroke="#7BC96F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M11 20c8-12 30-12 36 0" stroke="#F4A340" stroke-width="4" stroke-linecap="round"/>
+  <path d="M8.5 16.5c9-13 35-13 41 0" stroke="#F7C548" stroke-width="4" stroke-linecap="round"/>
+  <path d="M15 27l15-7 15 7-15 7z" fill="#E8F2FF"/>
+  <path d="M24 30h10v4H24z" fill="#4CB8F5"/>
+  <path d="M42 27v10c0 1.4-.8 2.8-2 3.4l-1.8.9V28.6z" fill="#F7C548"/>
+  <circle cx="40" cy="42" r="2.1" fill="#F7C548"/>
+  <text x="72" y="34" fill="#FAF9F5" font-family="Outfit, Plus Jakarta Sans, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-1.4">SCHOOLAK</text>
+  <text x="73" y="51" fill="#D6E2F1" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">SCHOOL OS</text>
+</svg>
